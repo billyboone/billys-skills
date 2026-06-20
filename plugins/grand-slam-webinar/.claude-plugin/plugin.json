@@ -1,0 +1,18 @@
+{
+  "name": "grand-slam-webinar",
+  "description": "Build a complete, end-to-end webinar funnel from a short context brief — offer, big idea, slide-by-slide outline, registration and thank-you pages, ad copy (cold + retargeting), the full email drip, the post-webinar call system, KPI targets, run sheet, and launch checklist.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Billy Boone"
+  },
+  "keywords": [
+    "webinar",
+    "funnel",
+    "vsl",
+    "masterclass",
+    "launch",
+    "marketing",
+    "email-sequence",
+    "offer"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "billys-skills",
+  "description": "Billy Boone's public Claude Code skills — battle-tested marketing and funnel-building tools, free to install.",
+  "owner": {
+    "name": "Billy Boone"
+  },
+  "plugins": [
+    {
+      "name": "grand-slam-webinar",
+      "description": "Build a complete, end-to-end webinar funnel from a short context brief — offer, big idea, slide-by-slide outline, registration and thank-you pages, ad copy, the full email drip, the post-webinar call system, KPI targets, run sheet, and launch checklist.",
+      "author": {
+        "name": "Billy Boone"
+      },
+      "category": "marketing",
+      "source": "./plugins/grand-slam-webinar"
+    }
+  ]
+}
